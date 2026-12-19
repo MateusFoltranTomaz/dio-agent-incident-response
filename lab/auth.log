@@ -1,0 +1,8 @@
+Dec 18 02:11:03 lab-server sshd[1201]: Failed password for root from 203.0.113.45 port 5511 ssh2
+Dec 18 02:11:09 lab-server sshd[1201]: Failed password for root from 203.0.113.45 port 5512 ssh2
+Dec 18 02:11:15 lab-server sshd[1201]: Failed password for root from 203.0.113.45 port 5513 ssh2
+Dec 18 02:11:21 lab-server sshd[1201]: Failed password for admin from 203.0.113.45 port 5514 ssh2
+Dec 18 02:11:27 lab-server sshd[1201]: Failed password for admin from 203.0.113.45 port 5515 ssh2
+Dec 18 02:11:33 lab-server sshd[1201]: Failed password for admin from 203.0.113.45 port 5516 ssh2
+Dec 18 02:12:02 lab-server sshd[1201]: Accepted password for admin from 203.0.113.45 port 5517 ssh2
+Dec 18 02:13:44 lab-server sudo: admin : TTY=pts/0 ; PWD=/home/admin ; USER=root ; COMMAND=/bin/cat /etc/shadow
