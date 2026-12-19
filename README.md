@@ -9,4 +9,4 @@ respondente de incidentes, sempre em laboratório próprio.
 - agent/persona.md - trecho do especialista adicionado
 - AGENTS.md - skill registrada na tabela
 - lab/auth.log - log SSH de laboratório usado nos testes
-- tests/ - evidências e prompts utilizados
+- tests - evidências e prompts utilizados
